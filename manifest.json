@@ -1,0 +1,27 @@
+{
+    "manifest_version": 3,
+    "name": " Simple Password Manager",
+    "version": "1.0",
+    "description": "Store and manage passwords from your browser.",
+    "action": {
+        "default_popup": "popup.html",
+        "default_icon": {
+            "16": "icon16.png",
+            "48": "icon48.png",
+            "128": "icon128.png"
+        }
+    },
+    "options_ui": {
+        "page": "options.html",
+        "open_in_tab": true
+    },
+
+    "permissions": ["storage"],
+
+    "content_scripts": [
+        {
+            "matches": ["<all_urls>"],
+            "js": ["content.js"]
+        }
+    ]
+}
